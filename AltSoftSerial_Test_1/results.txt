@@ -1,0 +1,22 @@
+AltSoftSerial transmit/ Receive Test
+on a UNO connect pins 8 and 9 for a loopback test
+using RS232 module connect pins 2 and 3 for a loopback test
+characters entered on serial monitor keyboard are echoed back via serial to the display
+basic loopback test pins 8 and 9 connected
+test 2 1234567890
+3456778990
+
+----------------------------------------------------
+RS232 module connected
+
+AltSoftSerial transmit/ Receive Test
+on a UNO connect pins 8 and 9 for a loopback test
+using RS232 module connect pins 2 and 3 for a loopback test
+characters entered on serial monitor keyboard are echoed back via serial to the display
+RS232 loopback test
+9pin Dtype pins 2 and 3 connacted
+UNO PIN 8 Rx to RS232 RXD
+UNO pin 9 Tx to RS232 TXD
+
+more tests 1234567890
+0987654321
